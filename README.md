@@ -38,7 +38,7 @@ I am a passionate **Flutter app developer** who loves building beautiful, scalab
 `UI Design` `UX Principles`
 
 **Tools:**
-`Git` `GitHub` `VS Code`
+`Git` `GitHub` `VS Code` `Android Studio` 
 
 **Core Skills:**
 `Data Structures` `Algorithms` `Problem Solving`
